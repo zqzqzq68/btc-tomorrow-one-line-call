@@ -27,3 +27,8 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+# Basis: BTC faded from its Fed-day spike near $51,100 toward ~$47,700, giving back over half that move.
+# Catalyst: the Fed's unanimous 25bp hike on 9 December took rates to 4.00-4.25%, with a hawkish dot plot signalling two more hikes in 2027.
+# The call looks for the $47,500 shelf to break first, with the close printing below the 9 December low of $46,831.
